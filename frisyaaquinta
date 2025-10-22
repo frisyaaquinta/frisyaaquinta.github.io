@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi SMA Teladan Bangsa</title>
+    <style>
+        /* Gaya dasar (inline style, idealnya di file .css terpisah) */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #004d99; /* Biru gelap khas sekolah */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #003366; /* Lebih gelap dari header */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #001a33;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .hero {
+            background: #e6f2ff;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMA TELADAN BANGSA</h1>
+        <p>"Mencetak Generasi Unggul dan Berakhlak Mulia"</p>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil Sekolah</a>
+        <a href="#akademik">Akademik</a>
+        <a href="#berita">Berita & Kegiatan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="beranda" class="hero">
+            <h2>Selamat Datang di Portal Resmi Kami 👋</h2>
+            <p>Jelajahi informasi lengkap mengenai visi, misi, kurikulum, dan berbagai kegiatan siswa di SMA Teladan Bangsa.</p>
+            <a href="#pendaftaran" style="display: inline-block; background-color: #ff6600; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 15px;">Daftar Sekarang!</a>
+        </section>
+
+        <section id="profil" class="section">
+            <h2>🏫 Profil Sekolah</h2>
+            <p>SMA Teladan Bangsa didirikan pada tahun 1985 dan telah mencetak ribuan lulusan berprestasi. Kami berkomitmen menyediakan lingkungan belajar yang inovatif dan suportif.</p>
+            <ul>
+                <li>Visi: Menjadi sekolah terdepan dalam ilmu pengetahuan dan karakter.</li>
+                <li>Misi: Melaksanakan pembelajaran berbasis teknologi dan pengembangan diri.</li>
+            </ul>
+            <p>Lihat lebih banyak di halaman <a href="profil.html">Profil Lengkap</a>.</p>
+        </section>
+
+        <hr>
+
+        <section id="akademik" class="section">
+            <h2>📚 Akademik</h2>
+            <p>Kami menawarkan tiga jurusan utama:</p>
+            <ol>
+                <li>Ilmu Pengetahuan Alam (IPA)</li>
+                <li>Ilmu Pengetahuan Sosial (IPS)</li>
+                <li>Bahasa dan Budaya</li>
+            </ol>
+            <p>Jadwal pelajaran dan informasi guru bisa diakses melalui tautan ini.</p>
+        </section>
+
+        <hr>
+
+        <section id="berita" class="section">
+            <h2>📣 Berita Terbaru</h2>
+            <article>
+                <h3>Juara Umum Olimpiade Sains Nasional 2024</h3>
+                <small>Diposting: 20 Oktober 2025</small>
+                <p>Selamat kepada tim olimpiade SMA Teladan Bangsa yang berhasil meraih gelar juara umum di OSN tahun ini! 
+
+[Image of a trophy]
+</p>
+            </article>
+            <article>
+                <h3>Kegiatan Bakti Sosial Tahunan</h3>
+                <small>Diposting: 15 Oktober 2025</small>
+                <p>Seluruh siswa kelas X dan XI berpartisipasi dalam bakti sosial di desa terpencil. Kegiatan ini bertujuan menumbuhkan rasa kepedulian sosial.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="kontak" class="section">
+            <h2>📞 Kontak Kami</h2>
+            <p>Jangan ragu untuk menghubungi kami jika ada pertanyaan!</p>
+            <address>
+                Alamat: Jl. Pendidikan No. 10, Kota Contoh, Indonesia<br>
+                Telepon: (021) 1234567<br>
+                Email: <a href="mailto:info@smateladan.sch.id">info@smateladan.sch.id</a>
+            </address>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 SMA Teladan Bangsa. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
